@@ -1,0 +1,35 @@
+name: mini_chat_app
+description: "Mini Chat Application"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  
+  # Local Storage
+  shared_preferences: ^2.2.3
+  
+  # HTTP Requests
+  http: ^1.2.0
+  
+  # Device Preview
+  device_preview: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
